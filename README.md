@@ -9,12 +9,12 @@ Launcher de escritorio para **Windows** con interfaz neón (tema *Vice City*) qu
 ## Capturas
 
 <p align="center">
-  <img src="images/menu-juego.png" alt="Enrutado y Juego" width="100%">
+  <img src="menu-juego.png" alt="Enrutado y Juego" width="100%">
 </p>
 
 <p align="center">
-  <img src="images/menu-instalar.png" alt="Instalar y Novedades" width="49%">
-  <img src="images/menu-ajustes.png" alt="Ajustes y Tools" width="49%">
+  <img src="menu-instalar.png" alt="Instalar y Novedades" width="49%">
+  <img src="menu-ajustes.png" alt="Ajustes y Tools" width="49%">
 </p>
 
 ## Para qué sirve: launcher para Darner
